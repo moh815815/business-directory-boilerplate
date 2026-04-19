@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand: #0c9de8;
+    --brand-dark: #065285;
+    --gold: #e8b422;
+    --surface: #f8fafc;
+    --text: #0f172a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body text-slate-800 bg-white antialiased;
+    direction: rtl;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-arabic;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-arabic font-semibold px-6 py-3 rounded-xl transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 border-2 border-brand-600 text-brand-600 hover:bg-brand-600 hover:text-white font-arabic font-semibold px-6 py-3 rounded-xl transition-all duration-200;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 text-slate-600 hover:text-brand-600 font-arabic font-medium px-4 py-2 rounded-lg hover:bg-slate-100 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-arabic font-bold text-slate-900;
+  }
+
+  .section-subtitle {
+    @apply text-lg text-slate-500 font-arabic mt-3 max-w-xl;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 text-xs font-arabic font-medium px-2.5 py-1 rounded-full;
+  }
+
+  .badge-blue {
+    @apply badge bg-brand-50 text-brand-700;
+  }
+
+  .badge-gold {
+    @apply badge bg-amber-50 text-amber-700;
+  }
+
+  .badge-green {
+    @apply badge bg-emerald-50 text-emerald-700;
+  }
+
+  .price-dot {
+    @apply text-brand-600 font-bold;
+  }
+
+  .stars {
+    @apply text-amber-400;
+  }
+
+  .input-field {
+    @apply w-full border border-slate-200 rounded-xl px-4 py-3 font-arabic text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition;
+  }
+
+  .glass {
+    @apply backdrop-blur-md bg-white/80 border border-white/60;
+  }
+}
+
+/* Staggered animation helpers */
+.anim-delay-1 { animation-delay: 0.1s; }
+.anim-delay-2 { animation-delay: 0.2s; }
+.anim-delay-3 { animation-delay: 0.3s; }
+.anim-delay-4 { animation-delay: 0.4s; }
+.anim-delay-5 { animation-delay: 0.5s; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
